@@ -1250,7 +1250,8 @@ def main():
     st.markdown(f"""
     <div class="contact-footer">
         <b>Questions or issues with this form?</b><br>
-        Contact Dr. Chad Lee, Extension Professor, UK:
+        Contact Dr. Mohammad Shamim, or Dr. Chad Lee, Extension Professor, UK:
+        <a href="mailto:{FORMSUBMIT_EMAIL}">✉️ {FORMSUBMIT_EMAIL}</a>
         <a href="mailto:{CONTACT_EMAIL}">✉️ {CONTACT_EMAIL}</a>
         &nbsp;&nbsp;|&nbsp;&nbsp;
         <span style="color:#888;font-size:0.82rem">
